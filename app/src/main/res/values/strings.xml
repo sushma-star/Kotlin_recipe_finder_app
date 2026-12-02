@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">recipepractice</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_recipes">Recipes</string>
+    <string name="nav_favorites">Favorites</string>
+
+    <!-- Home -->
+    <string name="home_title">Recipe Finder</string>
+    <string name="home_subtitle">What would you like to cook today?</string>
+    <string name="search_hint">Search recipes…</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_area">Cuisine</string>
+    <string name="filter_any">All</string>
+    <string name="active_filters">Active filters: %1$d</string>
+    <string name="clear_all">Clear all</string>
+    <string name="no_recipes_title">No recipes found</string>
+    <string name="no_recipes_message">Try another name, category or cuisine</string>
+    <string name="sort_az">Sort A–Z</string>
+    <string name="sort_za">Sort Z–A</string>
+    <string name="switch_to_list">Show as list</string>
+    <string name="switch_to_grid">Show as grid</string>
+
+    <!-- Dropdown -->
+    <string name="dropdown_search_hint">Search %1$s</string>
+    <string name="dropdown_no_match">No matches</string>
+    <string name="clear">Clear</string>
+
+    <!-- Details -->
+    <string name="tab_overview">Overview</string>
+    <string name="tab_ingredients">Ingredients</string>
+    <string name="tab_steps">Steps</string>
+    <string name="label_category">Category</string>
+    <string name="label_cuisine">Cuisine</string>
+    <string name="label_ingredients_count">Ingredients</string>
+    <string name="video_tutorial">Video tutorial</string>
+    <string name="watch_on_youtube">Watch on YouTube</string>
+    <string name="video_unavailable_title">Video not available</string>
+    <string name="video_unavailable_message">This recipe does not have a tutorial video</string>
+    <string name="no_instructions">No instructions available</string>
+    <string name="no_ingredients">No ingredients listed</string>
+    <string name="step_number">Step %1$d</string>
+    <string name="not_available">—</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="no_favorites_title">No favorites yet</string>
+    <string name="no_favorites_message">Tap the heart on any recipe to save it here</string>
+    <string name="saved_recipe">Saved recipe</string>
+    <string name="add_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+
+    <!-- Errors -->
+    <string name="error_network">Couldn\'t reach the recipe server. Check your connection.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_not_found">This recipe could not be found.</string>
+    <string name="retry">Retry</string>
+
+    <plurals name="results_count">
+        <item quantity="one">%1$d recipe</item>
+        <item quantity="other">%1$d recipes</item>
+    </plurals>
+    <plurals name="favorites_count">
+        <item quantity="one">%1$d saved recipe</item>
+        <item quantity="other">%1$d saved recipes</item>
+    </plurals></resources>
